@@ -1,0 +1,44 @@
+name: Surface Ceiling Light -CW
+products:
+  - id: surface_ceiling_light_cw
+entities:
+  - entity: light
+    dps:
+      - id: 20
+        type: boolean
+        name: switch
+        optional: true
+      - id: 21
+        type: string
+        name: color_mode
+        optional: true
+        mapping:
+          - dps_val: white
+            value: color_temp
+      - id: 22
+        type: integer
+        name: brightness
+        optional: true
+        range:
+          min: 10
+          max: 1000
+      - id: 23
+        type: integer
+        name: color_temp
+        optional: true
+        range:
+          min: 10
+          max: 1000
+        mapping:
+          - scale: 1000
+            step: 10
+            target_range:
+              min: 2700
+              max: 6500
+  - entity: switch
+    name: Extra mode
+    category: config
+    dps:
+      - id: 41
+        type: boolean
+        name: sensor
