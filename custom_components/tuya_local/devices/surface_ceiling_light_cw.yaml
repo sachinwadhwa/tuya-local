@@ -1,6 +1,7 @@
 name: Surface Ceiling Light -CW
 products:
-  - id: surface_ceiling_light_cw
+  - id: n043qpy0iml4gfee
+    model: KY-XD02
 entities:
   - entity: light
     dps:
@@ -41,4 +42,4 @@ entities:
     dps:
       - id: 41
         type: boolean
-        name: sensor
+        name: switch
